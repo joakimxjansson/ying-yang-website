@@ -1,6 +1,6 @@
 # Ying & Yang - Official Website
 
-En modern Next.js-webbplats för artist/DJ-duon Ying & Yang, inspirerad av r3hab.com.
+En modern Next.js-webbplats för artist/DJ-duon Ying & Yang.
 
 ## Tech Stack
 
